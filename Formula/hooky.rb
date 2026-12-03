@@ -1,8 +1,8 @@
 class Hooky < Formula
   desc "Minimal git hooks manager"
   homepage "https://github.com/brandonchinn178/hooky"
-  url "https://github.com/brandonchinn178/hooky/archive/refs/tags/v1.0.9.tar.gz"
-  sha256 "c4d975f5382965b6c7ca483fd855823f46bfaf67f16df8e8f0133648890da0ae"
+  url "https://github.com/brandonchinn178/hooky/archive/refs/tags/v1.0.10.tar.gz"
+  sha256 "918c7bce2f4861caf910caf22b92e8e1819dca216c0bfd55647ea1b63e8de29b"
   license "BSD-3-Clause"
 
   bottle do
