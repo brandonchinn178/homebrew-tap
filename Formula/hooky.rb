@@ -6,9 +6,9 @@ class Hooky < Formula
   license "BSD-3-Clause"
 
   bottle do
-    root_url "https://github.com/brandonchinn178/homebrew-tap/releases/download/hooky-1.0.9"
-    sha256 cellar: :any, arm64_tahoe:  "9a2cb3195d6967b5d26212ac2cd7bed30cc21c969984a63a3e54cf62a0d7e0b0"
-    sha256 cellar: :any, x86_64_linux: "71d47acf518442151fc64dd0b6bc7291c40fe72b2bfb99efcd056ee25b3c0039"
+    root_url "https://github.com/brandonchinn178/homebrew-tap/releases/download/hooky-1.0.10"
+    sha256 cellar: :any, arm64_tahoe:  "4c40897e35cc96fbe44731d3fa2ef34da018bf31f720b95d073a17bca38ab889"
+    sha256 cellar: :any, x86_64_linux: "b6df2396e543fdb5b37726d4082cca2f57117ae6feb68904ba31026d00cf08e1"
   end
 
   depends_on "ghc@9.12" => :build
